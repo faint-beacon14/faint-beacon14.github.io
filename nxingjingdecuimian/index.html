@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女刑警的催眠改造计划_都市悬疑连载_女刑警催眠心理剧</title>
+<meta name="description" content="女刑警的催眠改造计划官方专题站，收录都市悬疑连载、人物档案、剧情解析与追更互动，呈现女刑警与催眠师之间的心理博弈。">
+<meta name="keywords" content="女刑警的催眠改造计划,都市悬疑,催眠,女刑警,心理剧,连载">
+<meta property="og:title" content="女刑警的催眠改造计划_都市悬疑连载_女刑警催眠心理剧">
+<meta property="og:description" content="女刑警的催眠改造计划官方专题站，收录都市悬疑连载、人物档案、剧情解析与追更互动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3f7a;
+  --brand-2:#3a55a8;
+  --brand-ink:#16224a;
+  --accent:#7c5cff;
+  --accent-soft:#e8e3ff;
+  --warn:#c9522b;
+  --bg:#f4f6fb;
+  --bg-2:#ffffff;
+  --panel:#eef1f9;
+  --line:#d7dcea;
+  --text:#1e2740;
+  --muted:#5b6787;
+  --shadow:0 12px 34px rgba(27,40,80,.12);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--accent-soft);color:var(--brand-ink)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2.2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.3rem);letter-spacing:.02em;
+  color:var(--brand-ink);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--text);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--accent-soft);color:var(--brand-ink);text-decoration:none}
+.site-nav a.active{box-shadow:inset 0 0 0 1px #cbc0ff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(124,92,255,.30),transparent 60%),
+    linear-gradient(160deg,#1c2750 0%,#2b3f7a 48%,#3d2f6e 100%);
+  color:#eef1fb;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:22px 22px;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#b9a8ff}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d7ddf5;margin:0 0 1.4rem}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.tagchip{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.25rem .7rem;border-radius:999px;font-size:.82rem;color:#e6e9fa;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;border:0;cursor:pointer;
+  font-size:.96rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(124,92,255,.38)}
+.btn-primary:hover{transform:translateY(-2px);background:#6a48ff;text-decoration:none}
+.btn-ghost{background:transparent;color:#eef1fb;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px}
+.hero-card figcaption{font-size:.85rem;color:#c8cfea;margin-top:.6rem}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .5rem;color:var(--brand-ink)}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+.alt{background:var(--bg-2)}
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.alt .card{background:var(--bg)}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3cdf0}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-ink)}
+.card p{margin:0 0 .8rem;color:var(--muted);font-size:.94rem}
+.card .meta{font-size:.8rem;color:#7a86a6;letter-spacing:.02em}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.timeline .ep{
+  font-weight:800;color:#fff;background:linear-gradient(140deg,var(--brand),var(--accent));
+  border-radius:10px;text-align:center;padding:.5rem .3rem;font-size:.9rem;line-height:1.3;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:12px;font-size:.95rem;font-family:inherit;background:var(--bg-2);color:var(--text);
+}
+.filter-bar .chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);
+  color:var(--muted);cursor:pointer;font-size:.88rem;font-family:inherit;transition:.2s;
+}
+.filter-bar .chip:hover{border-color:var(--accent);color:var(--brand-ink)}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-result{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.empty{color:var(--muted);padding:1rem 0}
+
+/* Interaction list */
+.dossier-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.dossier{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:box-shadow .22s,border-color .22s;
+}
+.dossier:hover{border-color:#c3cdf0;box-shadow:var(--shadow)}
+.dossier h3{margin:0;font-size:1.05rem;color:var(--brand-ink)}
+.dossier p{margin:0;color:var(--muted);font-size:.93rem}
+.dossier .badge{
+  align-self:flex-start;font-size:.76rem;background:var(--accent-soft);color:var(--brand-ink);
+  padding:.15rem .6rem;border-radius:999px;
+}
+.dossier-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand-ink);background:var(--accent-soft)}
+.mini-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.liked{background:#ffe4dc;border-color:#ffb8a4;color:var(--warn)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c3cdf0;box-shadow:var(--shadow)}
+.faq summary{font-weight:600;color:var(--brand-ink);cursor:pointer;list-style:none;position:relative;padding-right:1.6rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:.2rem;top:0;font-size:1.15rem;color:var(--accent);transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2b3f7a,#4a3a80);color:#eef1fb;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{margin:0 0 1.1rem;color:#d3d9f3}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.form-row input::placeholder{color:#b4bddc}
+.form-msg{min-height:1.4em;font-size:.86rem;margin-top:.6rem;color:#c9ffd8}
+
+/* Footer */
+.site-footer{background:#161d33;color:#b8c1dc;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b8c1dc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8f9ab8;text-align:center}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);
+  background:var(--brand-ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,22,44,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:var(--bg-2);border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-ink)}
+.modal-box p{color:var(--muted);font-size:.94rem;margin:0 0 .8rem}
+.modal-close{
+  margin-left:auto;display:block;border:0;background:var(--panel);color:var(--text);
+  border-radius:10px;padding:.45rem .9rem;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--brand-ink)}
+
+/* Stats strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:1.1rem .8rem}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  .site-nav{flex-basis:100%;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+}
+@media (max-width:600px){
+  .timeline li{grid-template-columns:1fr}
+  .timeline .ep{padding:.35rem .3rem}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"女刑警的催眠改造计划",
+  "alternateName":"女刑警催眠心理剧专题站",
+  "description":"女刑警的催眠改造计划官方专题站，收录都市悬疑连载、人物档案、剧情解析与追更互动。",
+  "inLanguage":"zh-CN",
+  "url":"https://www.example.com/",
+  "publisher":{
+    "@type":"Organization",
+    "name":"女刑警的催眠改造计划创作组"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">女刑警的催眠<span>改造计划</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#story">剧情脉络</a></li>
+        <li><a href="#files">人物档案</a></li>
+        <li><a href="#notes">关键词解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#follow">追更互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-tags">
+          <span class="tagchip">都市悬疑</span>
+          <span class="tagchip">催眠心理</span>
+          <span class="tagchip">女刑警</span>
+          <span class="tagchip">连载更新</span>
+        </div>
+        <h1>女刑警的催眠改造计划：<em>在意识边缘</em>追踪真相的城市档案</h1>
+        <p class="lead">
+          《女刑警的催眠改造计划》以一座临江城市为舞台，讲述一名擅长察言观色的女刑警，在追查连环失忆案时，与一名游走在灰色地带的催眠师正面交锋。她必须在每次进入他人意识的过程中守住自我，而对方却在悄悄为她设计一场循序渐进的“改造”。本专题站收录剧情脉络、人物档案、关键词解析与追更互动，帮助你完整理解女刑警的催眠改造计划的多层叙事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">查看剧情脉络</a>
+          <a class="btn btn-ghost" href="#files">进入人物档案</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=780&q=70" alt="女刑警在夜间城市街头查案的场景，对应女刑警的催眠改造计划中的悬疑氛围" loading="lazy" width="780" height="520">
+        <figcaption>女刑警的催眠改造计划：夜查现场与意识线索交织的关键篇章。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>36</strong><span>女刑警的催眠改造计划已公开章节</span></div>
+        <div class="stat"><strong>9</strong><span>核心人物档案</span></div>
+        <div class="stat"><strong>4</strong><span>叙事时间线阶段</span></div>
+        <div class="stat"><strong>每周四</strong><span>追更节奏与解析同步</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>女刑警的催眠改造计划剧情脉络</h2>
+        <p>全剧以四个阶段推进：从最初的失忆现场，到催眠暗线的浮现，再到女刑警自我认知被反复改写，最终回到真相与选择的交汇点。以下按时间线梳理女刑警的催眠改造计划的关键节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="ep">第一幕<br>1-9章</div>
+          <div>
+            <h3>失忆现场的异常证词</h3>
+            <p>临江市连续出现三位目击者同时失忆的案件，女刑警苏允被指派负责重案组复核。她在问询中发现，所有证词的断裂点都指向同一间位于旧纺织厂改造区的心理工作室。表面平静的访谈里，她已经嗅到有人在对叙述节奏做精密的“修剪”。</p>
+          </div>
+        </li>
+        <li>
+          <div class="ep">第二幕<br>10-18章</div>
+          <div>
+            <h3>催眠师登场与被设计的偶遇</h3>
+            <p>催眠师沈砚以顾问身份进入案卷，言谈克制、逻辑严密，却在每次对话中悄悄埋下暗示。女刑警的催眠改造计划由此浮出水面：对方并不急于掩盖证据，而是希望她沿着自己铺设的路径一步步走下去。两人之间展开了一场以话语为武器的近身博弈。</p>
+          </div>
+        </li>
+        <li>
+          <div class="ep">第三幕<br>19-28章</div>
+          <div>
+            <h3>自我认知被反复改写</h3>
+            <p>连续的深度谈话让苏允开始怀疑自己的记忆片段。她列出“可靠”与“可疑”两份清单，用最朴素的刑侦方法对抗看不见的暗示。女刑警的催眠改造计划在此进入高压阶段：每一次接近真相，都要以一段自身记忆作为代价。</p>
+          </div>
+        </li>
+        <li>
+          <div class="ep">第四幕<br>29-36章</div>
+          <div>
+            <h3>反制与真相的回收</h3>
+            <p>苏允选择将催眠逻辑反转为调查工具，借助录音、时间线与第三方证词构建外部锚点。终局中，女刑警的催眠改造计划被拆解成一份可被审视的步骤清单，沈砚的动机也终于显现：他并非为了掩盖罪证，而是想验证一个关于“被塑造者能否自救”的命题。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="files">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物档案：女刑警的催眠改造计划核心角色</h2>
+        <p>将人物关系拆开看，女刑警的催眠改造计划其实是一场关于信任边界的长期测试。以下档案按阵营整理，可筛选、可搜索，并支持收藏与点赞记录你的关注点。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索人物姓名或关键词，如：苏允、暗示" aria-label="搜索人物档案">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="police" aria-pressed="false">警方阵营</button>
+        <button class="chip" data-filter="psych" aria-pressed="false">心理阵营</button>
+        <button class="chip" data-filter="witness" aria-pressed="false">证人阵营</button>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite"></p>
+
+      <div class="dossier-list" id="dossierList">
+        <article class="dossier" data-group="police" data-keys="苏允 女刑警 重案组 催眠 记忆 锚点">
+          <span class="badge">警方阵营</span>
+          <h3>苏允｜重案组主办侦查员</h3>
+          <p>她习惯用时间线重建事实，用细节核对口供。在女刑警的催眠改造计划中，她既是调查者，也是被观察对象。其最强能力是抗干扰的自我校准：每当认知动摇，她会重新回到现场物证，用外部证据为自己“复位”。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="128" aria-pressed="false">♥ 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="苏允｜重案组主办侦查员">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="dossier" data-group="psych" data-keys="沈砚 催眠师 暗示 顾问 心理工作室">
+          <span class="badge">心理阵营</span>
+          <h3>沈砚｜资深催眠师与顾问</h3>
+          <p>语调平稳、措辞精确，擅长在自然对话中植入不易察觉的语言锚点。他并不否认自己参与女刑警的催眠改造计划，反而坦然称之为“一场关于边界的实验”。他对苏允始终保持克制的好奇，这也成为剧情张力最集中的地方。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="214" aria-pressed="false">♥ 点赞 <span class="like-num">214</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="沈砚｜资深催眠师与顾问">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="dossier" data-group="police" data-keys="周叙 技术科 录音 时间线 证据">
+          <span class="badge">警方阵营</span>
+          <h3>周叙｜技术科语音分析员</h3>
+          <p>负责逐帧比对访谈录音的节奏变化，是女刑警的催眠改造计划中最重要的“外部记忆”。他相信技术不能替代判断，但能证明发生过什么。多条被忽略的停顿与尾音起伏，最终成为拆解暗示链条的关键证据。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="86" aria-pressed="false">♥ 点赞 <span class="like-num">86</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="周叙｜技术科语音分析员">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="dossier" data-group="witness" data-keys="程弥 目击者 失忆 纺织厂 证词">
+          <span class="badge">证人阵营</span>
+          <h3>程弥｜第一位失忆目击者</h3>
+          <p>他的证词完整而平静，恰恰因为过于完整而显得异常。女刑警的催眠改造计划从复查他的访谈录像开始：被删去的十四秒与一次不自然的窗反射，让整起案件的方向彻底改变。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="57" aria-pressed="false">♥ 点赞 <span class="like-num">57</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="程弥｜第一位失忆目击者">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="dossier" data-group="psych" data-keys="黎晚 助理 催眠 记录 手稿">
+          <span class="badge">心理阵营</span>
+          <h3>黎晚｜工作室助理</h3>
+          <p>她保管所有谈话记录与手稿，对沈砚的方法既熟悉又保留意见。她的犹豫成为女刑警的催眠改造计划中最柔软的一环：她最终选择交出一份未公开的排练稿，让暗示结构第一次被完整记录。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="102" aria-pressed="false">♥ 点赞 <span class="like-num">102</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="黎晚｜工作室助理">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="dossier" data-group="witness" data-keys="韩泊 旧纺织厂 门卫 目击 线索">
+          <span class="badge">证人阵营</span>
+          <h3>韩泊｜旧纺织厂门卫</h3>
+          <p>他记得每晚进出的人，却记不清日期的顺序。在女刑警的催眠改造计划里，他提供的不是清晰口供，而是一张手绘的访客时间草图。正是这张草图，让苏允意识到暗示并非只发生在访谈室内。</p>
+          <div class="dossier-actions">
+            <button class="mini-btn like-btn" data-count="41" aria-pressed="false">♥ 点赞 <span class="like-num">41</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="韩泊｜旧纺织厂门卫">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的人物档案，试试“苏允”“催眠”“录音”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关键词解析：女刑警的催眠改造计划看什么</h2>
+        <p>“女刑警的催眠改造计划”这个题目包含三层信息：职业身份、方法与目标。把它们拆开理解，能更清楚地看到这部都市悬疑作品的结构。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>女刑警：职业视角带来的推理节奏</h3>
+          <p>侦探线并不依赖巧合，而是依靠标准化流程：走访、复核、比对、复现。女刑警的催眠改造计划把刑侦步骤当作对抗缓冲——当主观记忆开始摇晃，客观证据仍在原地。</p>
+          <p class="meta">关键词：女刑警 · 重案组 · 证据链</p>
+        </article>
+        <article class="card">
+          <h3>催眠：以语言为武器的心理博弈</h3>
+          <p>作品中的暗示来自语速、停顿、重复句尾与场景暗示，而非夸张的钟摆。女刑警的催眠改造计划用大量对话描写对白节奏，让读者跟着一起辨认哪一句被悄悄重复过。</p>
+          <p class="meta">关键词：催眠 · 暗示 · 语言锚点</p>
+        </article>
+        <article class="card">
+          <h3>改造计划：从外部叙述到内心选择</h3>
+          <p>“计划”既是施术者的实验设计，也是被施术者的自我重建。女刑警的催眠改造计划最终讨论的是：一个人能否在反复被定义之后，重新说出“我是谁”。</p>
+          <p class="meta">关键词：改造计划 · 自我认知 · 边界</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>追更手记：女刑警的催眠改造计划的阅读提示</h2>
+        <p>以下内容帮助读者在追更过程中校准理解，三段递进，对应女刑警的催眠改造计划的三种阅读层。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>层一：把对话当现场</h3>
+          <p>访谈戏在女刑警的催眠改造计划中占比极高。建议留意每场对话的开场句和收尾句，它们往往承担暗示的植入与回收。语速变化、重复词与沉默长度都是可被读取的线索。</p>
+          <p class="meta">适宜阅读：第1～12章</p>
+        </article>
+        <article class="card">
+          <h3>层二：把记忆当证人</h3>
+          <p>当女刑警的催眠改造计划进入中段，叙事开始出现互相矛盾的回忆版本。此时不必急于判断真假，先按“谁说、何时说、旁人是否在场”三项做记录，矛盾会自己显现。</p>
+          <p class="meta">适宜阅读：第13～26章</p>
+        </article>
+        <article class="card">
+          <h3>层三：把选择当结局</h3>
+          <p>末段真正的判断不再来自证据，而来自当事人的选择。女刑警的催眠改造计划把最重的一笔留给苏允在压力下的决定，也让“改造”一词获得了反向的重量。</p>
+          <p class="meta">适宜阅读：第27～36章</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于《女刑警的催眠改造计划》的更新节奏、阅读顺序与内容设定，集中回答在这里。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>女刑警的催眠改造计划是完整故事还是连载？</summary>
+          <p>目前为连载状态，已公开36章，按四个阶段推进。每周四更新正文，解析手记同步上线，读者可以对后续章节进行订阅与追更。</p>
+        </details>
+        <details>
+          <summary>阅读顺序建议怎么安排？</summary>
+          <p>建议按章节正序阅读，先通过“剧情脉络”了解四幕结构，再配合“人物档案”理解阵营关系。若时间紧张，可先看第三幕与第四幕，再回读前两幕确认暗示的铺设方式。</p>
+        </details>
+        <details>
+          <summary>作品中的催眠描写是否基于现实心理学？</summary>
+          <p>相关描写以语言停顿、暗示句式和访谈情境为核心，参考了常见的心理访谈形式，但为了叙事节奏做了明显处理。它属于都市悬疑的戏剧化表达，不宜作为现实操作参考。</p>
+        </details>
+        <details>
+          <summary>人物档案里的收藏与点赞有什么用？</summary>
+          <p>收藏用于标记你关注的角色，点赞会即时反映在该角色的互动数字上。后续推出的角色关系图将优先展示高热度角色，帮助你与同好讨论女刑警的催眠改造计划中的人物走向。</p>
+        </details>
+        <details>
+          <summary>可以在哪里参与讨论或投稿解析？</summary>
+          <p>页面底部的“追更互动”入口支持订阅更新提示，也提供投稿说明。提交的剧情解析与角色短评，会在核对内容与女刑警的催眠改造计划设定一致性后，进入每月精选。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="follow">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>追更女刑警的催眠改造计划</h2>
+          <p>留下邮箱，即可在每周四更新后收到章节提示与解析手记。你也可以先收藏本页，把女刑警的催眠改造计划的核心线索留在随手可及的位置。</p>
+          <form class="form-row" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <div style="display:grid;gap:.7rem">
+          <button class="btn btn-ghost" id="openModal" type="button">查看投稿与解析说明</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本专题页</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>女刑警的催眠改造计划</h3>
+        <p style="margin:0;font-size:.9rem">都市悬疑心理连载专题站，聚焦剧情脉络、人物档案与关键词解析，与读者一起梳理每一个暗示与回收。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#story">剧情脉络</a></li>
+          <li><a href="#files">人物档案</a></li>
+          <li><a href="#notes">关键词解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#follow">追更互动</a></li>
+          <li><a href="#story">四幕结构说明</a></li>
+          <li><a href="#files">角色阵营筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>女刑警</li>
+          <li>催眠心理</li>
+          <li>都市悬疑</li>
+          <li>改造计划</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 女刑警的催眠改造计划 创作组 · 本站内容为悬疑虚构叙事，仅供阅读与讨论 · 更新日期：2026年12月3日</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">投稿与内容反馈说明</h3>
+    <div id="modalBody">
+      <p>欢迎提交你对《女刑警的催眠改造计划》的剧情解析、角色短评或阅读建议。投稿内容需与作品设定相关，并说明所依据的章节。</p>
+      <p>若你发现页面内容与设定不符、描述存在歧义，或希望补充某个角色的背景说明，也可以通过本入口反馈。我们会在三个工作日内核对并回复。</p>
+      <p>邮箱：contact@example.com</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      document.querySelectorAll('.site-nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 人物检索与分类筛选
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#dossierList .dossier'));
+  var result = document.getElementById('filterResult');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var groupOk = (activeFilter === 'all') || item.dataset.group === activeFilter;
+      var text = (item.dataset.keys + ' ' + item.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = groupOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    result.textContent = '当前显示 ' + visible + ' 条人物档案' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyTip.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.innerHTML = '♥ 点赞 <span class="like-num">' + (n-1) + '</span>';
+        showToast('已取消点赞');
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <span class="like-num">' + (n+1) + '</span>';
+        showToast('点赞成功');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy + ' — 女刑警的催眠改造计划人物档案';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动选择文本'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffc9b8';
+      emailInput.focus();
+      return;
+    }
+    formMsg.style.color = '#c9ffd8';
+    formMsg.textContent = '订阅成功，每周四更新后将第一时间通知你。';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalClose = document.getElementById('modalClose');
+  var defaultBody = modalBody.innerHTML;
+  var defaultTitle = modalTitle.textContent;
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modalTitle.textContent = defaultTitle;
+    modalBody.innerHTML = defaultBody;
+  }
+  document.getElementById('openModal').addEventListener('click', function(){
+    openModal(defaultTitle, defaultBody);
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'女刑警的催眠改造计划', text:'都市悬疑连载专题站', url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('专题页链接已复制，可分享给朋友'); });
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '<p>感谢反馈。请简要说明你遇到的问题或希望补充的女刑警的催眠改造计划相关内容，例如章节页码与具体描述。</p><p>你可以将反馈发送至 report@example.com，我们会在核对后更新页面。</p><p>说明：本页内容为悬疑虚构叙事，不含现实操作指导。</p>');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
